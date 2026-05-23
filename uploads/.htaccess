@@ -1,0 +1,9 @@
+# Prevent direct access to PHP files in uploads
+<Files *.php>
+    Require all denied
+</Files>
+
+# Allow image files
+<FilesMatch "\.(jpg|jpeg|png|gif|webp)$">
+    Require all granted
+</FilesMatch>
